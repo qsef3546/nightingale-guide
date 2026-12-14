@@ -1,0 +1,70 @@
+[
+ {
+  "header": [
+   "Name",
+   "Tier",
+   "Critical Damage %",
+   "Durability",
+   "Melee Damage %",
+   "Injury Resistance %"
+  ],
+  "rows": [
+   {
+    "Name": "Gneiss",
+    "Tier": "3",
+    "Critical Damage %": "",
+    "Durability": "40",
+    "Melee Damage %": "",
+    "Injury Resistance %": ""
+   },
+   {
+    "Name": "Granite",
+    "Tier": "3",
+    "Critical Damage %": "",
+    "Durability": "",
+    "Melee Damage %": "4",
+    "Injury Resistance %": ""
+   },
+   {
+    "Name": "Marble",
+    "Tier": "3",
+    "Critical Damage %": "4",
+    "Durability": "",
+    "Melee Damage %": "",
+    "Injury Resistance %": ""
+   },
+   {
+    "Name": "Rocks (Crude)",
+    "Tier": "0",
+    "Critical Damage %": "",
+    "Durability": "",
+    "Melee Damage %": "",
+    "Injury Resistance %": ""
+   },
+   {
+    "Name": "Sandstone",
+    "Tier": "1",
+    "Critical Damage %": "",
+    "Durability": "10",
+    "Melee Damage %": "",
+    "Injury Resistance %": ""
+   },
+   {
+    "Name": "Schist",
+    "Tier": "2",
+    "Critical Damage %": "",
+    "Durability": "",
+    "Melee Damage %": "",
+    "Injury Resistance %": "7.5"
+   },
+   {
+    "Name": "Slate",
+    "Tier": "1",
+    "Critical Damage %": "",
+    "Durability": "",
+    "Melee Damage %": "2",
+    "Injury Resistance %": ""
+   }
+  ]
+ }
+]

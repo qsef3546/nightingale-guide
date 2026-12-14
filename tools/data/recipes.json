@@ -1,0 +1,7901 @@
+[
+ {
+  "name": "Action",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Alchemical Ink",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Refined Pigment",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Glass",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.1
+  }
+ },
+ {
+  "name": "Animal Fibre",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Raw Meat",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.1
+  }
+ },
+ {
+  "name": "Aromatic",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Flower",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Oil",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5,
+   "Fed": 5,
+   "EffectDuration": 180
+  }
+ },
+ {
+  "name": "Artisanal Axe Head",
+  "kind": "component",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Axe Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Filigree",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Artisanal Pick Head",
+  "kind": "component",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Pick Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Filigree",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Axe Head",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Blade",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Barrel",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Shaft",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Beam",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Straps",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Blade",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Metal Plate",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Bones",
+  "kind": "component",
+  "tier": 0,
+  "slots": [
+   {
+    "category_or_item": "Chitin",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.25
+  }
+ },
+ {
+  "name": "Braid",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Thread",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Foil",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.1
+  }
+ },
+ {
+  "name": "Brass Ingot",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Copper Ingot",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Zinc Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Bricks",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Powder Stone",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Bronze Ingot",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Copper Ingot",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Tin Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Broth",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Bone",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Oil",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Spice",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.25,
+   "Fed": 5,
+   "EffectDuration": 180
+  }
+ },
+ {
+  "name": "Buckles",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Metal Plate",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Buttons",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Carved Stone",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Stone Block",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Carved Wood",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 3
+  }
+ },
+ {
+  "name": "Ceramic",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Powder Stone",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5
+  }
+ },
+ {
+  "name": "Charm Bauble",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Carved Stone",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wire",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.3
+  }
+ },
+ {
+  "name": "Charm Braid",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Braid",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Refined Pigment",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.1
+  }
+ },
+ {
+  "name": "Charm Cord",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Twine",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Portal Item",
+    "qty": 10
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.05
+  }
+ },
+ {
+  "name": "Charm Thread",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Thread",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Refined Pigment",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.01
+  }
+ },
+ {
+  "name": "Cloth",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Thread",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.25
+  }
+ },
+ {
+  "name": "Coated Paper",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Raw Paper",
+    "qty": 6
+   },
+   {
+    "category_or_item": "Coating",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.02
+  }
+ },
+ {
+  "name": "Coating",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Cloth",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.12
+  }
+ },
+ {
+  "name": "Collocated Lotus",
+  "kind": "component",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Portal Item",
+    "qty": 3
+   },
+   {
+    "category_or_item": "Precious Metal Ingot",
+    "qty": 5
+   },
+   {
+    "category_or_item": "Focal Shard",
+    "qty": 5
+   }
+  ],
+  "base_stats": {}
+ },
+ {
+  "name": "Counter Balance",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Carved Stone",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Crude Gunpowder",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Wood Crude",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Rocks",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.1
+  }
+ },
+ {
+  "name": "Cut Gem",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Gem",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Powder Stone",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.1
+  }
+ },
+ {
+  "name": "Deboned Raw Fish",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Raw Fish",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5,
+   "Fed": 5,
+   "EffectDuration": 180
+  }
+ },
+ {
+  "name": "Dough",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Refined Flour",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Oil",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5,
+   "Fed": 5,
+   "EffectDuration": 180
+  }
+ },
+ {
+  "name": "Durable Cloth",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Cloth Basic Only",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Lining",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Enchanted Parchment",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Hide",
+    "qty": 3
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.1
+  }
+ },
+ {
+  "name": "Etched Ingot",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot Unetched",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5
+  }
+ },
+ {
+  "name": "Fabled Bone",
+  "kind": "component",
+  "tier": 0,
+  "slots": [
+   {
+    "category_or_item": "Chitin",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5
+  }
+ },
+ {
+  "name": "Fabled Hide",
+  "kind": "component",
+  "tier": 0,
+  "slots": [
+   {
+    "category_or_item": "Chitin",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.75
+  }
+ },
+ {
+  "name": "Fabric",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Refined Fibre",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Fasteners",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.25
+  }
+ },
+ {
+  "name": "Felt",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Hide",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.25
+  }
+ },
+ {
+  "name": "Fileted Raw Fish",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Raw Fish",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.4,
+   "Fed": 5,
+   "EffectDuration": 180
+  }
+ },
+ {
+  "name": "Filigree",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Wire",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.1
+  }
+ },
+ {
+  "name": "Focal Shard",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Cut Gem No Focal",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Ink",
+    "qty": 6
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.25
+  }
+ },
+ {
+  "name": "Foil",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Precious Liquid Metal",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.12
+  }
+ },
+ {
+  "name": "Foil Paper",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Foil",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Coated Cardstock",
+    "qty": 6
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.03
+  }
+ },
+ {
+  "name": "Forged Handle",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Shaft",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Ornament",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Fragrant Dough",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Aromatic",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Dough",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5,
+   "Fed": 5,
+   "EffectDuration": 180
+  }
+ },
+ {
+  "name": "Gem Bauble",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Filigree",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.2
+  }
+ },
+ {
+  "name": "Gilded Blade",
+  "kind": "component",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Blade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Precious Metal Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Gilded Lumber",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Regular Lumber",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 5
+  }
+ },
+ {
+  "name": "Glass",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.25
+  }
+ },
+ {
+  "name": "Grip",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Hide",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wrap",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Ground Coffee",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Coffee",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5,
+   "Fed": 5,
+   "EffectDuration": 180,
+   "StaminaMax": 5
+  }
+ },
+ {
+  "name": "Guard",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Shaft",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Gunpowder",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Sulphur",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Coal",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.1
+  }
+ },
+ {
+  "name": "Hammerhead",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Handle",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Pole",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Fasteners",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Hardened Pick Head",
+  "kind": "component",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Pick Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Alloy Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Hide",
+  "kind": "component",
+  "tier": 0,
+  "slots": [
+   {
+    "category_or_item": "Chitin",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5
+  }
+ },
+ {
+  "name": "Hilt",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Carved Wood",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Hinge",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.1
+  }
+ },
+ {
+  "name": "Hybrid Stone",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Stone Block No Hybrid",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Stone Block No Hybrid",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Infusion",
+  "kind": "component",
+  "tier": 0,
+  "slots": [
+   {
+    "category_or_item": "Essence T2",
+    "qty": 10
+   }
+  ],
+  "base_stats": {}
+ },
+ {
+  "name": "Ingot",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Ore",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5
+  }
+ },
+ {
+  "name": "Leather",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Hide",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5
+  }
+ },
+ {
+  "name": "Lens",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Glass",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.25
+  }
+ },
+ {
+  "name": "Line",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Animal Fibre",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Lining",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Cloth Basic Only",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Thread",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Liquid Metal",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Essence Dust",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Lumber",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Log",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 3
+  }
+ },
+ {
+  "name": "Lustrous Ink",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Vibrant Ink",
+    "qty": 6
+   },
+   {
+    "category_or_item": "Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.1
+  }
+ },
+ {
+  "name": "Magickal Inscription",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Ink",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Paper",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.1
+  }
+ },
+ {
+  "name": "Marinade",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Oil",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Spice",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.1,
+   "Fed": 5,
+   "EffectDuration": 180
+  }
+ },
+ {
+  "name": "Marinated Raw Meat",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Raw Meat",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Marinade",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5,
+   "Fed": 5,
+   "EffectDuration": 180
+  }
+ },
+ {
+  "name": "Marksman Barrel",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Barrel Basic Only",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Ornament",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Martial Axe Head",
+  "kind": "component",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Axe Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Alloy Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Masterwork Action",
+  "kind": "component",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Refined Action",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Hinge",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Metal Plate",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Masterwork Barrel",
+  "kind": "component",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Marksman Barrel",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Masterwork Bow Arms",
+  "kind": "component",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Masterwork Grip",
+  "kind": "component",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Grip Basic",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Leather",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Masterwork Handle",
+  "kind": "component",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Gem",
+    "qty": 4
+   },
+   {
+    "category_or_item": "Handle Basic Only",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Masterwork Ornament",
+  "kind": "component",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Ornament",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Stone Block",
+    "qty": 4
+   },
+   {
+    "category_or_item": "Filigree",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Precious Liquid Metal",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Masterwork Sheath",
+  "kind": "component",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Leather",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Cloth",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Masterwork Toolhead",
+  "kind": "component",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Anytool Head",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Mechanical Gears",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.1
+  }
+ },
+ {
+  "name": "Metal Ball Bearings",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.15,
+   "StrengthBonus": 1.5,
+   "DamageBonus": 1.5
+  }
+ },
+ {
+  "name": "Metal Plate",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Metal Tip",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.25
+  }
+ },
+ {
+  "name": "Moderate Dark Seal",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Carved Stone",
+    "qty": 1
+   },
+   {
+    "category_or_item": "T1Dark Seal",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5
+  }
+ },
+ {
+  "name": "Moderate Human Seal",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Carved Stone",
+    "qty": 1
+   },
+   {
+    "category_or_item": "T1Human Seal",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5
+  }
+ },
+ {
+  "name": "Moderate Nature Seal",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Carved Stone",
+    "qty": 1
+   },
+   {
+    "category_or_item": "T1Nature Seal",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5
+  }
+ },
+ {
+  "name": "Motor",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Gears",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Wire Copper",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Ingot",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Moulded Glass",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Glass Basic Only",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Oil",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Seed",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.25,
+   "Fed": 5,
+   "EffectDuration": 60
+  }
+ },
+ {
+  "name": "Ornament",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.25
+  }
+ },
+ {
+  "name": "Paint",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Powder Stone",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Refined Pigment",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.25
+  }
+ },
+ {
+  "name": "Paper",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Log",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.01
+  }
+ },
+ {
+  "name": "Pick Head",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Point",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Pole",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Polished Coral",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Coral",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Porcelain",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Powder Stone",
+    "qty": 8
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5
+  }
+ },
+ {
+  "name": "Powder",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Stone Block",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.1
+  }
+ },
+ {
+  "name": "Powerful Dark Seal",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Hybrid Stone",
+    "qty": 1
+   },
+   {
+    "category_or_item": "T2Dark Seal",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Powerful Human Seal",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Hybrid Stone",
+    "qty": 1
+   },
+   {
+    "category_or_item": "T2Human Seal",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Powerful Nature Seal",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Hybrid Stone",
+    "qty": 1
+   },
+   {
+    "category_or_item": "T2Nature Seal",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Refined Action",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Action Basic Only",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Gears",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Refined Fibre",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Fibre Unrefined",
+    "qty": 6
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Refined Flour",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Flour Grain",
+    "qty": 5
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.1,
+   "Fed": 5,
+   "EffectDuration": 180
+  }
+ },
+ {
+  "name": "Refined Millet",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Millet Grain",
+    "qty": 10
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5,
+   "Fed": 5,
+   "EffectDuration": 60
+  }
+ },
+ {
+  "name": "Refined Pigment",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Pigment",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.01
+  }
+ },
+ {
+  "name": "Reinforced Hammerhead",
+  "kind": "component",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Hammer Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Alloy Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Reinforced Leather",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Leather Basic Only",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Fasteners",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5
+  }
+ },
+ {
+  "name": "Reservoir",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Ritual Gem",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Gem",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Gem",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Ink",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Essence Dust",
+    "qty": 5
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Rope",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Thread",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.25
+  }
+ },
+ {
+  "name": "Rough Bauble",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Stone Block",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Plant Fibre",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5
+  }
+ },
+ {
+  "name": "Seasoned Raw Meat",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Raw Meat",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Spice",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5,
+   "Fed": 5,
+   "EffectDuration": 180
+  }
+ },
+ {
+  "name": "Seed",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Seed Requirements",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.05,
+   "Fed": 5,
+   "EffectDuration": 60
+  }
+ },
+ {
+  "name": "Shaft",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Shingles",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Woodor Stone",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Spice",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Raw Spice",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.01,
+   "EffectDuration": 180,
+   "Fed": 5
+  }
+ },
+ {
+  "name": "Steel Ingot",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Ingot Iron Non Etched",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Coal",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Stock",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Pole",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1
+  }
+ },
+ {
+  "name": "Straps",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Hide",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.25
+  }
+ },
+ {
+  "name": "Thread",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Fibre",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.01
+  }
+ },
+ {
+  "name": "Tier 1 Essence",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Essence T1",
+    "qty": 1
+   }
+  ],
+  "base_stats": {}
+ },
+ {
+  "name": "Tier 2 Essence",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Essence Dust",
+    "qty": 100
+   }
+  ],
+  "base_stats": {}
+ },
+ {
+  "name": "Tier 3 Essence",
+  "kind": "component",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Essence T1",
+    "qty": 100
+   }
+  ],
+  "base_stats": {}
+ },
+ {
+  "name": "Tier 4 Essence",
+  "kind": "component",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Essence T2",
+    "qty": 100
+   }
+  ],
+  "base_stats": {}
+ },
+ {
+  "name": "Twine",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Fibre",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.05
+  }
+ },
+ {
+  "name": "Vibrant Ink",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ink Generic Only",
+    "qty": 6
+   },
+   {
+    "category_or_item": "Gunpowder",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.1
+  }
+ },
+ {
+  "name": "Weak Dark Seal",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Stone Block",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Bound Ichor",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.25
+  }
+ },
+ {
+  "name": "Weak Human Seal",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Stone Block",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Bone",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.25
+  }
+ },
+ {
+  "name": "Weak Nature Seal",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Stone Block",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Seed",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.25
+  }
+ },
+ {
+  "name": "Wick",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Twine",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.01
+  }
+ },
+ {
+  "name": "Wire",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.1
+  }
+ },
+ {
+  "name": "Wood Bundle",
+  "kind": "component",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Test One Tag",
+    "qty": 0
+   }
+  ],
+  "base_stats": {}
+ },
+ {
+  "name": "Wrap",
+  "kind": "component",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Straps",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Straps",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.1
+  }
+ },
+ {
+  "name": "Aristocratic Umbrella",
+  "kind": "tool",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Straps",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1,
+   "Durability": 150,
+   "StaminaRegenRate": 2,
+   "MagicPower": 0.02
+  }
+ },
+ {
+  "name": "Dauntless Axepick",
+  "kind": "tool",
+  "tier": 5,
+  "slots": [
+   {
+    "category_or_item": "Hardened Pick Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Martial Axe Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "MeleeDamage": 230,
+   "WeakPointDamage": 1.3,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 2.5,
+   "MagicPower": 53
+  }
+ },
+ {
+  "name": "Dauntless Climbing Picks",
+  "kind": "tool",
+  "tier": 5,
+  "slots": [
+   {
+    "category_or_item": "Hardened Pick Head",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Grip",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Ornament",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "MeleeDamage": 243,
+   "StaminaCost": 3,
+   "Strength": 10,
+   "WeakPointDamage": 1.9,
+   "Weight": 4,
+   "MagicPower": 53,
+   "Range": 1500
+  }
+ },
+ {
+  "name": "Dauntless Fishing Rod",
+  "kind": "tool",
+  "tier": 5,
+  "slots": [
+   {
+    "category_or_item": "Shaft",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Line",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Hilt",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Gears",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "Fishing": 25,
+   "MagicPower": 53,
+   "Weight": 4,
+   "Strength": 8,
+   "MeleeDamage": 80,
+   "WeakPointDamage": 2.4
+  }
+ },
+ {
+  "name": "Dauntless Hammer",
+  "kind": "tool",
+  "tier": 5,
+  "slots": [
+   {
+    "category_or_item": "Reinforced Hammer Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Grip",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Filigree",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1000,
+   "MeleeDamage": 153,
+   "StaminaCost": 2,
+   "Strength": 15,
+   "Weight": 1.5,
+   "MagicPower": 53,
+   "WeakPointDamage": 2.8
+  }
+ },
+ {
+  "name": "Dauntless Hunting Knife",
+  "kind": "tool",
+  "tier": 5,
+  "slots": [
+   {
+    "category_or_item": "Gilded Blade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Guard",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Leather",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Grip",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1000,
+   "MeleeDamage": 102,
+   "StaminaCost": 2,
+   "Strength": 10,
+   "WeakPointDamage": 5.5,
+   "Weight": 1.5,
+   "MagicPower": 53,
+   "Stealth": 0.25
+  }
+ },
+ {
+  "name": "Dauntless Lantern",
+  "kind": "tool",
+  "tier": 5,
+  "slots": [
+   {
+    "category_or_item": "Molded Glass",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wire",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Filigree",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1000,
+   "Weight": 2,
+   "HealthRegenRate": 400,
+   "MeleeDamage": 270,
+   "StaminaRegenRate": 4
+  }
+ },
+ {
+  "name": "Dauntless Mining Pick",
+  "kind": "tool",
+  "tier": 5,
+  "slots": [
+   {
+    "category_or_item": "Hardened Pick Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Forged Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Pole",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wrap",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "MeleeDamage": 305,
+   "WeakPointDamage": 2.4,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 2.5,
+   "MagicPower": 53
+  }
+ },
+ {
+  "name": "Dauntless Sickle",
+  "kind": "tool",
+  "tier": 5,
+  "slots": [
+   {
+    "category_or_item": "Gilded Blade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Forged Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Grip",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Ornament",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1000,
+   "MeleeDamage": 243,
+   "StaminaCost": 2,
+   "Strength": 10,
+   "Weight": 1,
+   "MagicPower": 53,
+   "WeakPointDamage": 1.4
+  }
+ },
+ {
+  "name": "Dauntless Umbrella Glider",
+  "kind": "tool",
+  "tier": 5,
+  "slots": [
+   {
+    "category_or_item": "Cloth",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wire",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Ornament",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1,
+   "Durability": 600,
+   "StaminaRegenRate": 5
+  }
+ },
+ {
+  "name": "Dauntless Watering Can",
+  "kind": "tool",
+  "tier": 5,
+  "slots": [
+   {
+    "category_or_item": "Reservoir",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Grip",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Ornament",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 2,
+   "Durability": 800,
+   "Capacity": 20
+  }
+ },
+ {
+  "name": "Dauntless Wood Axe",
+  "kind": "tool",
+  "tier": 5,
+  "slots": [
+   {
+    "category_or_item": "Martial Axe Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Grip",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Counter Balance",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "MeleeDamage": 270,
+   "WeakPointDamage": 1.5,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 1.9,
+   "MagicPower": 53
+  }
+ },
+ {
+  "name": "Lantern",
+  "kind": "tool",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Glass",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 450,
+   "Weight": 1,
+   "HealthRegenRate": 100,
+   "MeleeDamage": 80,
+   "StaminaRegenRate": 1
+  }
+ },
+ {
+  "name": "Makeshift Hunting Knife",
+  "kind": "tool",
+  "tier": 0,
+  "slots": [
+   {
+    "category_or_item": "Rocks",
+    "qty": 3
+   },
+   {
+    "category_or_item": "Wood Crude",
+    "qty": 3
+   },
+   {
+    "category_or_item": "Plant Fibre",
+    "qty": 6
+   }
+  ],
+  "base_stats": {
+   "Durability": 100,
+   "MeleeDamage": 3,
+   "StaminaCost": 2,
+   "Strength": 10,
+   "Weight": 1,
+   "WeakPointDamage": 3,
+   "Stealth": 0.05
+  }
+ },
+ {
+  "name": "Makeshift Mining Pick",
+  "kind": "tool",
+  "tier": 0,
+  "slots": [
+   {
+    "category_or_item": "Rocks",
+    "qty": 3
+   },
+   {
+    "category_or_item": "Wood Crude",
+    "qty": 3
+   },
+   {
+    "category_or_item": "Plant Fibre",
+    "qty": 6
+   }
+  ],
+  "base_stats": {
+   "Durability": 100,
+   "MeleeDamage": 8.5,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 2,
+   "WeakPointDamage": 1.6
+  }
+ },
+ {
+  "name": "Makeshift Sickle",
+  "kind": "tool",
+  "tier": 0,
+  "slots": [
+   {
+    "category_or_item": "Rocks",
+    "qty": 3
+   },
+   {
+    "category_or_item": "Wood Crude",
+    "qty": 3
+   },
+   {
+    "category_or_item": "Plant Fibre",
+    "qty": 6
+   }
+  ],
+  "base_stats": {
+   "Durability": 75,
+   "MeleeDamage": 5,
+   "StaminaCost": 2,
+   "Strength": 10,
+   "Weight": 1,
+   "WeakPointDamage": 1.2
+  }
+ },
+ {
+  "name": "Makeshift Torch",
+  "kind": "tool",
+  "tier": 0,
+  "slots": [
+   {
+    "category_or_item": "Wood Crude",
+    "qty": 5
+   },
+   {
+    "category_or_item": "Plant Fibre",
+    "qty": 5
+   }
+  ],
+  "base_stats": {
+   "Durability": 50,
+   "Weight": 0.1,
+   "RangedDamage": 5,
+   "WeakPointDamage": 1
+  }
+ },
+ {
+  "name": "Makeshift Wood Axe",
+  "kind": "tool",
+  "tier": 0,
+  "slots": [
+   {
+    "category_or_item": "Rocks",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wood Crude",
+    "qty": 3
+   },
+   {
+    "category_or_item": "Plant Fibre",
+    "qty": 6
+   }
+  ],
+  "base_stats": {
+   "Durability": 100,
+   "MeleeDamage": 7.5,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 2,
+   "WeakPointDamage": 1.5
+  }
+ },
+ {
+  "name": "Masterwork Axe",
+  "kind": "tool",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Toolhead",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Grip",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 1250,
+   "MeleeDamage": 608,
+   "WeakPointDamage": 2.1,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 1.5,
+   "MagicPower": 120
+  }
+ },
+ {
+  "name": "Masterwork Axepick",
+  "kind": "tool",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Toolhead",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Ornament",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 1250,
+   "MeleeDamage": 518,
+   "WeakPointDamage": 1.3,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 2.5,
+   "MagicPower": 120
+  }
+ },
+ {
+  "name": "Masterwork Climbing Picks",
+  "kind": "tool",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Toolhead",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Ornament",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 1250,
+   "MeleeDamage": 548,
+   "StaminaCost": 3,
+   "Strength": 10,
+   "WeakPointDamage": 2.1,
+   "Weight": 4,
+   "MagicPower": 120,
+   "Range": 1600
+  }
+ },
+ {
+  "name": "Masterwork Fishing Rod",
+  "kind": "tool",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Grip",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Ornament",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 1250,
+   "Fishing": 35,
+   "MagicPower": 120,
+   "Weight": 4,
+   "Strength": 5.5,
+   "MeleeDamage": 180,
+   "WeakPointDamage": 2.8
+  }
+ },
+ {
+  "name": "Masterwork Hammer",
+  "kind": "tool",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Toolhead",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Counter Balance",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 1500,
+   "MeleeDamage": 345,
+   "StaminaCost": 2,
+   "Strength": 15,
+   "Weight": 1.5,
+   "MagicPower": 120,
+   "WeakPointDamage": 3.2
+  }
+ },
+ {
+  "name": "Masterwork Knife",
+  "kind": "tool",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Toolhead",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Guard",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 1500,
+   "MeleeDamage": 230,
+   "StaminaCost": 2,
+   "Strength": 10,
+   "WeakPointDamage": 6.5,
+   "Weight": 1.5,
+   "MagicPower": 120,
+   "Stealth": 0.3
+  }
+ },
+ {
+  "name": "Masterwork Lantern",
+  "kind": "tool",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Molded Glass",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Filigree",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 1500,
+   "Weight": 2,
+   "HealthRegenRate": 700,
+   "MeleeDamage": 608,
+   "StaminaRegenRate": 6
+  }
+ },
+ {
+  "name": "Masterwork Pick",
+  "kind": "tool",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Toolhead",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Ornament",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 1250,
+   "MeleeDamage": 687,
+   "WeakPointDamage": 2.8,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 2.5,
+   "MagicPower": 120
+  }
+ },
+ {
+  "name": "Masterwork Sickle",
+  "kind": "tool",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Toolhead",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Hilt",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 1200,
+   "MeleeDamage": 548,
+   "StaminaCost": 2,
+   "Strength": 10,
+   "Weight": 1,
+   "MagicPower": 120,
+   "WeakPointDamage": 1.5
+  }
+ },
+ {
+  "name": "Masterwork Spyglass",
+  "kind": "tool",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Glass Lens",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Grip",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Ornament",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 1000,
+   "Weight": 2,
+   "Stealth": 0.3
+  }
+ },
+ {
+  "name": "Masterwork Umbrella",
+  "kind": "tool",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Cloth",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Ornament",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1,
+   "Durability": 1000,
+   "StaminaRegenRate": 7
+  }
+ },
+ {
+  "name": "Masterwork Watering Can",
+  "kind": "tool",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Reservoir",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Ornament",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 2,
+   "Durability": 1500,
+   "Capacity": 50
+  }
+ },
+ {
+  "name": "Mystic Axepick",
+  "kind": "tool",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Artisanal Pick Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Artisanal Axe Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1000,
+   "MeleeDamage": 345,
+   "WeakPointDamage": 1.3,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 2.5,
+   "MagicPower": 80
+  }
+ },
+ {
+  "name": "Mystic Climbing Picks",
+  "kind": "tool",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Artisanal Pick Head",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Ornament",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1000,
+   "MeleeDamage": 365,
+   "StaminaCost": 3,
+   "Strength": 10,
+   "WeakPointDamage": 2,
+   "Weight": 4,
+   "MagicPower": 80,
+   "Range": 1500
+  }
+ },
+ {
+  "name": "Mystic Fishing Rod",
+  "kind": "tool",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Pole",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Line",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Filigree",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1000,
+   "Fishing": 30,
+   "MagicPower": 80,
+   "Weight": 4,
+   "Strength": 5.5,
+   "MeleeDamage": 120,
+   "WeakPointDamage": 2.6
+  }
+ },
+ {
+  "name": "Mystic Hammer",
+  "kind": "tool",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Reinforced Hammer Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Counter Balance",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1200,
+   "MeleeDamage": 230,
+   "StaminaCost": 2,
+   "Strength": 15,
+   "Weight": 1.5,
+   "MagicPower": 80,
+   "WeakPointDamage": 3
+  }
+ },
+ {
+  "name": "Mystic Hunting Knife",
+  "kind": "tool",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Gilded Blade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Guard",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Hilt",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1200,
+   "MeleeDamage": 153,
+   "StaminaCost": 2,
+   "Strength": 10,
+   "WeakPointDamage": 6,
+   "Weight": 1.5,
+   "MagicPower": 80,
+   "Stealth": 0.25
+  }
+ },
+ {
+  "name": "Mystic Lantern",
+  "kind": "tool",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Molded Glass",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Forged Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Filigree",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1200,
+   "Weight": 2,
+   "HealthRegenRate": 600,
+   "MeleeDamage": 405,
+   "StaminaRegenRate": 5
+  }
+ },
+ {
+  "name": "Mystic Mining Pick",
+  "kind": "tool",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Artisanal Pick Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Counter Balance",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1000,
+   "MeleeDamage": 458,
+   "WeakPointDamage": 2.6,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 2.5,
+   "MagicPower": 80
+  }
+ },
+ {
+  "name": "Mystic Sickle",
+  "kind": "tool",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Gilded Blade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Filigree",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1200,
+   "MeleeDamage": 365,
+   "StaminaCost": 2,
+   "Strength": 10,
+   "Weight": 1,
+   "MagicPower": 80,
+   "WeakPointDamage": 1.4
+  }
+ },
+ {
+  "name": "Mystic Spyglass",
+  "kind": "tool",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Glass Lens",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Grip",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Filigree",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 500,
+   "Weight": 2,
+   "Stealth": 0.25
+  }
+ },
+ {
+  "name": "Mystic Umbrella Glider",
+  "kind": "tool",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Cloth",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Pole",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wire",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1,
+   "Durability": 800,
+   "StaminaRegenRate": 6
+  }
+ },
+ {
+  "name": "Mystic Watering Can",
+  "kind": "tool",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Reservoir",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Filigree",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 2,
+   "Durability": 1000,
+   "Capacity": 20
+  }
+ },
+ {
+  "name": "Mystic Wood Axe",
+  "kind": "tool",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Artisanal Axe Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Hilt",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1000,
+   "MeleeDamage": 405,
+   "WeakPointDamage": 2,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 1.5,
+   "MagicPower": 80
+  }
+ },
+ {
+  "name": "Ornate Axepick",
+  "kind": "tool",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Axe Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Pick Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Shaft",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 600,
+   "MeleeDamage": 153,
+   "WeakPointDamage": 1.3,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 2,
+   "MagicPower": 35
+  }
+ },
+ {
+  "name": "Ornate Climbing Picks",
+  "kind": "tool",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Pick Head",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Pole",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Ornament",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 600,
+   "MeleeDamage": 162,
+   "StaminaCost": 3,
+   "Strength": 10,
+   "WeakPointDamage": 1.8,
+   "Weight": 3,
+   "MagicPower": 35,
+   "Range": 1200
+  }
+ },
+ {
+  "name": "Ornate Fishing Rod",
+  "kind": "tool",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Pole",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Line",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Fasteners",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 600,
+   "Fishing": 20,
+   "MagicPower": 35,
+   "Weight": 3,
+   "Strength": 4,
+   "MeleeDamage": 53,
+   "WeakPointDamage": 2.2
+  }
+ },
+ {
+  "name": "Ornate Hammer",
+  "kind": "tool",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Hammer Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Shaft",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Fasteners",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "MeleeDamage": 102,
+   "StaminaCost": 2,
+   "Strength": 15,
+   "Weight": 1,
+   "MagicPower": 35,
+   "WeakPointDamage": 2.6
+  }
+ },
+ {
+  "name": "Ornate Hunting Knife",
+  "kind": "tool",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Blade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Guard",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wrap",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "MeleeDamage": 68,
+   "StaminaCost": 2,
+   "Strength": 10,
+   "WeakPointDamage": 5,
+   "Weight": 1,
+   "MagicPower": 35,
+   "Stealth": 0.2
+  }
+ },
+ {
+  "name": "Ornate Lantern",
+  "kind": "tool",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Shaft",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Glass",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wire",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "Weight": 2,
+   "HealthRegenRate": 300,
+   "MeleeDamage": 180,
+   "StaminaRegenRate": 3
+  }
+ },
+ {
+  "name": "Ornate Mining Pick",
+  "kind": "tool",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Pick Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Pole",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Counter Balance",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "MeleeDamage": 203,
+   "WeakPointDamage": 2.2,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 2,
+   "MagicPower": 35
+  }
+ },
+ {
+  "name": "Ornate Sickle",
+  "kind": "tool",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Blade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Hilt",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Ornament",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "MeleeDamage": 162,
+   "StaminaCost": 2,
+   "Strength": 10,
+   "Weight": 1,
+   "MagicPower": 35,
+   "WeakPointDamage": 1.3
+  }
+ },
+ {
+  "name": "Ornate Spyglass",
+  "kind": "tool",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Shaft",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Glass Lens",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Fasteners",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 250,
+   "Weight": 1,
+   "Stealth": 0.2
+  }
+ },
+ {
+  "name": "Ornate Umbrella Glider",
+  "kind": "tool",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Wrap",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Pole",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wire",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1,
+   "Durability": 500,
+   "StaminaRegenRate": 4
+  }
+ },
+ {
+  "name": "Ornate Watering Can",
+  "kind": "tool",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Reservoir",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wire",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Ornament",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1.5,
+   "Durability": 600,
+   "Capacity": 15
+  }
+ },
+ {
+  "name": "Ornate Wood Axe",
+  "kind": "tool",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Axe Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Pole",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Filigree",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 600,
+   "MeleeDamage": 180,
+   "WeakPointDamage": 1.8,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 1.5,
+   "MagicPower": 35
+  }
+ },
+ {
+  "name": "Pioneer’s Umbrella",
+  "kind": "tool",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Straps",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1,
+   "Durability": 150,
+   "StaminaRegenRate": 2,
+   "MagicPower": 0.02
+  }
+ },
+ {
+  "name": "Refined Axepick",
+  "kind": "tool",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 400,
+   "MeleeDamage": 68,
+   "WeakPointDamage": 1.3,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 1.5,
+   "MagicPower": 15
+  }
+ },
+ {
+  "name": "Refined Climbing Picks",
+  "kind": "tool",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 400,
+   "MeleeDamage": 72,
+   "StaminaCost": 3,
+   "Strength": 10,
+   "WeakPointDamage": 1.6,
+   "Weight": 2,
+   "MagicPower": 15,
+   "Range": 900
+  }
+ },
+ {
+  "name": "Refined Fishing Rod",
+  "kind": "tool",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Ingot",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 400,
+   "Fishing": 10,
+   "MagicPower": 15,
+   "Weight": 2,
+   "Strength": 3,
+   "MeleeDamage": 23,
+   "WeakPointDamage": 1.8
+  }
+ },
+ {
+  "name": "Refined Hammer",
+  "kind": "tool",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 450,
+   "MeleeDamage": 45,
+   "StaminaCost": 2,
+   "Strength": 15,
+   "Weight": 1,
+   "MagicPower": 15,
+   "WeakPointDamage": 2.2
+  }
+ },
+ {
+  "name": "Refined Hunting Knife",
+  "kind": "tool",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 450,
+   "MeleeDamage": 30,
+   "StaminaCost": 2,
+   "Strength": 10,
+   "Weight": 0.5,
+   "WeakPointDamage": 4,
+   "Stealth": 0.15,
+   "MagicPower": 15
+  }
+ },
+ {
+  "name": "Refined Mining Pick",
+  "kind": "tool",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 400,
+   "MeleeDamage": 90,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 1.5,
+   "WeakPointDamage": 1.8,
+   "MagicPower": 15
+  }
+ },
+ {
+  "name": "Refined Sickle",
+  "kind": "tool",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 450,
+   "MeleeDamage": 72,
+   "StaminaCost": 2,
+   "Strength": 10,
+   "Weight": 1,
+   "MagicPower": 15,
+   "WeakPointDamage": 1.2
+  }
+ },
+ {
+  "name": "Refined Umbrella Glider",
+  "kind": "tool",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Leather",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1,
+   "Durability": 300,
+   "StaminaRegenRate": 2
+  }
+ },
+ {
+  "name": "Refined Watering Can",
+  "kind": "tool",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Weight": 1,
+   "Durability": 250,
+   "Capacity": 10
+  }
+ },
+ {
+  "name": "Refined Wood Axe",
+  "kind": "tool",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 400,
+   "MeleeDamage": 80,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 1.5,
+   "WeakPointDamage": 1.6,
+   "MagicPower": 15
+  }
+ },
+ {
+  "name": "Rugged Axepick",
+  "kind": "tool",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Blade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Point",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Pole",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 500,
+   "MeleeDamage": 102,
+   "WeakPointDamage": 1.3,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 2,
+   "MagicPower": 23
+  }
+ },
+ {
+  "name": "Rugged Climbing Picks",
+  "kind": "tool",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Point",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Shaft",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wrap",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 500,
+   "MeleeDamage": 108,
+   "StaminaCost": 3,
+   "Strength": 10,
+   "WeakPointDamage": 1.7,
+   "Weight": 3,
+   "MagicPower": 23,
+   "Range": 1200
+  }
+ },
+ {
+  "name": "Rugged Fishing Rod",
+  "kind": "tool",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Shaft",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Line",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Fasteners",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 500,
+   "Fishing": 15,
+   "MagicPower": 23,
+   "Weight": 3,
+   "Strength": 5.5,
+   "MeleeDamage": 35,
+   "WeakPointDamage": 2
+  }
+ },
+ {
+  "name": "Rugged Hammer",
+  "kind": "tool",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Pole",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wrap",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 600,
+   "MeleeDamage": 68,
+   "StaminaCost": 2,
+   "Strength": 15,
+   "Weight": 1,
+   "MagicPower": 23,
+   "WeakPointDamage": 2.4
+  }
+ },
+ {
+  "name": "Rugged Hunting Knife",
+  "kind": "tool",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Blade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wrap",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Hilt",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 600,
+   "MeleeDamage": 45,
+   "StaminaCost": 2,
+   "Strength": 10,
+   "WeakPointDamage": 4.5,
+   "Weight": 1,
+   "MagicPower": 23,
+   "Stealth": 0.2
+  }
+ },
+ {
+  "name": "Rugged Lantern",
+  "kind": "tool",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Shaft",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Glass",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Fasteners",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 600,
+   "Weight": 2,
+   "HealthRegenRate": 200,
+   "MeleeDamage": 120,
+   "StaminaRegenRate": 2
+  }
+ },
+ {
+  "name": "Rugged Mining Pick",
+  "kind": "tool",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Point",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Shaft",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Hilt",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 500,
+   "MeleeDamage": 120,
+   "WeakPointDamage": 2,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 2,
+   "MagicPower": 23
+  }
+ },
+ {
+  "name": "Rugged Sickle",
+  "kind": "tool",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Blade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Hilt",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wrap",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 600,
+   "MeleeDamage": 108,
+   "StaminaCost": 2,
+   "Strength": 10,
+   "Weight": 1,
+   "MagicPower": 23,
+   "WeakPointDamage": 1.3
+  }
+ },
+ {
+  "name": "Rugged Umbrella Glider",
+  "kind": "tool",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Leather",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Shaft",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wire",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1,
+   "Durability": 400,
+   "StaminaRegenRate": 3
+  }
+ },
+ {
+  "name": "Rugged Watering Can",
+  "kind": "tool",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Reservoir",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Shaft",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Fasteners",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1.5,
+   "Durability": 600,
+   "Capacity": 15
+  }
+ },
+ {
+  "name": "Rugged Wood Axe",
+  "kind": "tool",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Blade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Shaft",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wrap",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 500,
+   "MeleeDamage": 120,
+   "WeakPointDamage": 1.5,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 1.7,
+   "MagicPower": 23
+  }
+ },
+ {
+  "name": "Simple Climbing Picks",
+  "kind": "tool",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Stone Block",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Log",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Straps",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 250,
+   "MeleeDamage": 48,
+   "StaminaCost": 3,
+   "Strength": 10,
+   "WeakPointDamage": 1.5,
+   "Weight": 2,
+   "MagicPower": 10,
+   "Range": 600
+  }
+ },
+ {
+  "name": "Simple Fishing Rod",
+  "kind": "tool",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Log",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Animal Fibre",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Bone",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 250,
+   "Fishing": 5,
+   "MagicPower": 10,
+   "Weight": 2,
+   "Strength": 2,
+   "MeleeDamage": 15,
+   "WeakPointDamage": 1.6
+  }
+ },
+ {
+  "name": "Simple Hammer",
+  "kind": "tool",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Stone Block",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Log",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Straps",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 300,
+   "MeleeDamage": 30,
+   "StaminaCost": 2,
+   "Strength": 15,
+   "Weight": 1,
+   "WeakPointDamage": 2,
+   "MagicPower": 10
+  }
+ },
+ {
+  "name": "Simple Hunting Knife",
+  "kind": "tool",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Stone Block",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Log",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 300,
+   "MeleeDamage": 20,
+   "StaminaCost": 2,
+   "Strength": 10,
+   "Weight": 1,
+   "WeakPointDamage": 3.5,
+   "Stealth": 0.1,
+   "MagicPower": 10
+  }
+ },
+ {
+  "name": "Simple Mining Pick",
+  "kind": "tool",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Stone Block",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Log",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 250,
+   "MeleeDamage": 60,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 2,
+   "WeakPointDamage": 1.6,
+   "MagicPower": 10
+  }
+ },
+ {
+  "name": "Simple Sickle",
+  "kind": "tool",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Stone Block",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Log",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 300,
+   "MeleeDamage": 48,
+   "StaminaCost": 2,
+   "Strength": 10,
+   "Weight": 1,
+   "WeakPointDamage": 1.2,
+   "MagicPower": 10
+  }
+ },
+ {
+  "name": "Simple Umbrella",
+  "kind": "tool",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Log",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Hide",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1,
+   "Durability": 200,
+   "StaminaRegenRate": 1
+  }
+ },
+ {
+  "name": "Simple Watering Can",
+  "kind": "tool",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Stone Block",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Log",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Straps",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 1,
+   "Durability": 250,
+   "Capacity": 5
+  }
+ },
+ {
+  "name": "Simple Wood Axe",
+  "kind": "tool",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Stone Block",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Log",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 250,
+   "MeleeDamage": 53,
+   "StaminaCost": 4,
+   "Strength": 15,
+   "Weight": 1.5,
+   "WeakPointDamage": 1.5,
+   "MagicPower": 10
+  }
+ },
+ {
+  "name": "Snowball",
+  "kind": "tool",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Essence Dust",
+    "qty": 10
+   }
+  ],
+  "base_stats": {
+   "Durability": 250,
+   "Weight": 0.1,
+   "RangedDamage": 5,
+   "WeakPointDamage": 1.5,
+   "Strength": 2,
+   "StaminaCost": 2
+  }
+ },
+ {
+  "name": "Spyglass",
+  "kind": "tool",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Glass Lens",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 100,
+   "Weight": 0.5,
+   "Stealth": 0.15
+  }
+ },
+ {
+  "name": "Blunderbuss",
+  "kind": "weapon",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Stock",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Action",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 300,
+   "Range": 20,
+   "RangedDamage": 450,
+   "Strength": 30,
+   "Weight": 5,
+   "WeakPointDamage": 1.1,
+   "MagicPower": 15
+  }
+ },
+ {
+  "name": "Dagger",
+  "kind": "weapon",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 400,
+   "MeleeDamage": 25,
+   "StaminaCost": 5,
+   "Strength": 0.5,
+   "WeakPointDamage": 1.5,
+   "Weight": 0.5,
+   "MagicPower": 1,
+   "Stealth": 3,
+   "StaminaEfficiency": 1
+  }
+ },
+ {
+  "name": "Dauntless Dagger",
+  "kind": "weapon",
+  "tier": 5,
+  "slots": [
+   {
+    "category_or_item": "Gilded Blade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Guard",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Grip",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Counter Balance",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "MeleeDamage": 40,
+   "StaminaCost": 5,
+   "Strength": 1,
+   "WeakPointDamage": 2,
+   "Weight": 1,
+   "MagicPower": 1,
+   "Stealth": 5,
+   "StaminaEfficiency": 1
+  }
+ },
+ {
+  "name": "Dauntless Explosive Grenade Satchel",
+  "kind": "weapon",
+  "tier": 5,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Gunpowder",
+    "qty": 6
+   },
+   {
+    "category_or_item": "Wick",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Alloy Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 30,
+   "Weight": 0.1,
+   "RangedDamage": 380,
+   "Strength": 40
+  }
+ },
+ {
+  "name": "Dauntless Lancaster",
+  "kind": "weapon",
+  "tier": 5,
+  "slots": [
+   {
+    "category_or_item": "Marksman Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wrap",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Stock",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Action",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "Range": 30,
+   "RangedDamage": 365,
+   "Strength": 15,
+   "Weight": 2,
+   "WeakPointDamage": 2.25,
+   "MagicPower": 53
+  }
+ },
+ {
+  "name": "Dauntless Lever-Action Rifle",
+  "kind": "weapon",
+  "tier": 5,
+  "slots": [
+   {
+    "category_or_item": "Marksman Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Fasteners",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Stock",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Refined Action",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1000,
+   "Range": 100,
+   "RangedDamage": 255,
+   "Strength": 15,
+   "Weight": 3,
+   "WeakPointDamage": 2,
+   "MagicPower": 53
+  }
+ },
+ {
+  "name": "Dauntless Maul",
+  "kind": "weapon",
+  "tier": 5,
+  "slots": [
+   {
+    "category_or_item": "Reinforced Hammer Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Grip",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Ornament",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "MeleeDamage": 507,
+   "StaminaCost": 3,
+   "Strength": 20,
+   "Weight": 5,
+   "MagicPower": 53
+  }
+ },
+ {
+  "name": "Dauntless Short Bow",
+  "kind": "weapon",
+  "tier": 5,
+  "slots": [
+   {
+    "category_or_item": "Carved Wood",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Line",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Etched Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 600,
+   "Range": 40,
+   "RangedDamage": 383,
+   "Strength": 20,
+   "Weight": 2.5,
+   "WeakPointDamage": 2.5,
+   "MagicPower": 53
+  }
+ },
+ {
+  "name": "Dauntless Shotgun",
+  "kind": "weapon",
+  "tier": 5,
+  "slots": [
+   {
+    "category_or_item": "Marksman Barrel",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Refined Action",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 600,
+   "Range": 40,
+   "RangedDamage": 810,
+   "Strength": 20,
+   "Weight": 5,
+   "WeakPointDamage": 1.1,
+   "MagicPower": 53,
+   "MeleeDamage": 200
+  }
+ },
+ {
+  "name": "Dauntless Slingbow",
+  "kind": "weapon",
+  "tier": 5,
+  "slots": [
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Filigree",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Rope",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Leather",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 600,
+   "Range": 50,
+   "RangedDamage": 507,
+   "Strength": 15,
+   "Weight": 4,
+   "MagicPower": 53,
+   "WeakPointDamage": 1.75
+  }
+ },
+ {
+  "name": "Dauntless Sword",
+  "kind": "weapon",
+  "tier": 5,
+  "slots": [
+   {
+    "category_or_item": "Gilded Blade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Forged Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Grip",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Ornament",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1000,
+   "MeleeDamage": 194,
+   "StaminaCost": 3,
+   "Strength": 10,
+   "Weight": 1,
+   "MagicPower": 53,
+   "WeakPointDamage": 2.8
+  }
+ },
+ {
+  "name": "Dauntless Throwing Knife Sheath",
+  "kind": "weapon",
+  "tier": 5,
+  "slots": [
+   {
+    "category_or_item": "Blade",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Reinforced Leather",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 80,
+   "Weight": 0.1,
+   "RangedDamage": 203,
+   "WeakPointDamage": 3.5,
+   "Strength": 4,
+   "StaminaCost": 2
+  }
+ },
+ {
+  "name": "Dispel Grenade Satchel",
+  "kind": "weapon",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Essence Dust",
+    "qty": 25
+   },
+   {
+    "category_or_item": "Wick",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 15,
+   "Weight": 0.1
+  }
+ },
+ {
+  "name": "Masterwork Blunderbuss",
+  "kind": "weapon",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Action",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "Range": 20,
+   "RangedDamage": 3420,
+   "Strength": 30,
+   "Weight": 5,
+   "WeakPointDamage": 1.1,
+   "MagicPower": 120
+  }
+ },
+ {
+  "name": "Masterwork Bolt-Action Rifle",
+  "kind": "weapon",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Masterwork Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Action",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1000,
+   "Range": 100,
+   "RangedDamage": 761,
+   "Strength": 20,
+   "Weight": 4,
+   "WeakPointDamage": 3,
+   "MagicPower": 120
+  }
+ },
+ {
+  "name": "Masterwork Explosive Grenade Satchel",
+  "kind": "weapon",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Ornament",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Gunpowder",
+    "qty": 6
+   },
+   {
+    "category_or_item": "Masterwork Sheath",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 30,
+   "Weight": 0.1,
+   "RangedDamage": 570,
+   "Strength": 40
+  }
+ },
+ {
+  "name": "Masterwork Lancaster",
+  "kind": "weapon",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Stock",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Action",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1250,
+   "Range": 30,
+   "RangedDamage": 822,
+   "Strength": 15,
+   "Weight": 2,
+   "WeakPointDamage": 2.5,
+   "MagicPower": 120
+  }
+ },
+ {
+  "name": "Masterwork Launcher",
+  "kind": "weapon",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Grip",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Bowarms",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 1500,
+   "Range": 40,
+   "RangedDamage": 747,
+   "Strength": 25,
+   "Weight": 2.5,
+   "WeakPointDamage": 1.1,
+   "MagicPower": 120
+  }
+ },
+ {
+  "name": "Masterwork Lever-Action Rifle",
+  "kind": "weapon",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Action",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 1500,
+   "Range": 100,
+   "RangedDamage": 575,
+   "Strength": 15,
+   "Weight": 3,
+   "WeakPointDamage": 2.5,
+   "MagicPower": 120
+  }
+ },
+ {
+  "name": "Masterwork Longbow",
+  "kind": "weapon",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Bowarms",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Grip",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Ornament",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 1000,
+   "Range": 40,
+   "RangedDamage": 1430,
+   "Strength": 20,
+   "Weight": 2.5,
+   "WeakPointDamage": 4,
+   "MagicPower": 120
+  }
+ },
+ {
+  "name": "Masterwork Maul",
+  "kind": "weapon",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Toolhead",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Ornament",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 1250,
+   "MeleeDamage": 1142,
+   "StaminaCost": 3,
+   "Strength": 20,
+   "Weight": 5,
+   "MagicPower": 120
+  }
+ },
+ {
+  "name": "Masterwork Porter Pistol",
+  "kind": "weapon",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Ornament",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Stock",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Action",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1500,
+   "Range": 30,
+   "RangedDamage": 729,
+   "Strength": 15,
+   "Weight": 2,
+   "WeakPointDamage": 1.5,
+   "MagicPower": 120
+  }
+ },
+ {
+  "name": "Masterwork Revolver",
+  "kind": "weapon",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Stock",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Action",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1500,
+   "Range": 30,
+   "RangedDamage": 891,
+   "Strength": 15,
+   "Weight": 2,
+   "WeakPointDamage": 2,
+   "MagicPower": 120
+  }
+ },
+ {
+  "name": "Masterwork Short Bow",
+  "kind": "weapon",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Bowarms",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Grip",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Ornament",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 1000,
+   "Range": 40,
+   "RangedDamage": 863,
+   "Strength": 20,
+   "Weight": 2.5,
+   "WeakPointDamage": 3,
+   "MagicPower": 120
+  }
+ },
+ {
+  "name": "Masterwork Shotgun",
+  "kind": "weapon",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Action",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 1000,
+   "Range": 40,
+   "RangedDamage": 1823,
+   "Strength": 20,
+   "Weight": 5,
+   "WeakPointDamage": 1.1,
+   "MagicPower": 120,
+   "MeleeDamage": 400
+  }
+ },
+ {
+  "name": "Masterwork Slingbow",
+  "kind": "weapon",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Bowarms",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Ornament",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Grip",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 1000,
+   "Range": 50,
+   "RangedDamage": 1522,
+   "Strength": 15,
+   "Weight": 4,
+   "MagicPower": 120,
+   "WeakPointDamage": 2
+  }
+ },
+ {
+  "name": "Masterwork Sword",
+  "kind": "weapon",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Toolhead",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Guard",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 1500,
+   "MeleeDamage": 437,
+   "StaminaCost": 3,
+   "Strength": 10,
+   "Weight": 1,
+   "MagicPower": 120,
+   "WeakPointDamage": 3.2
+  }
+ },
+ {
+  "name": "Masterwork Throwing Knife Sheath",
+  "kind": "weapon",
+  "tier": 8,
+  "slots": [
+   {
+    "category_or_item": "Masterwork Toolhead",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Masterwork Sheath",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Hilt",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 100,
+   "Weight": 0.1,
+   "RangedDamage": 456,
+   "WeakPointDamage": 4,
+   "Strength": 4,
+   "StaminaCost": 2
+  }
+ },
+ {
+  "name": "Mystic Blunderbuss",
+  "kind": "weapon",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Marksman Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Refined Action",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "Range": 20,
+   "RangedDamage": 2280,
+   "Strength": 30,
+   "Weight": 5,
+   "WeakPointDamage": 1.1,
+   "MagicPower": 80
+  }
+ },
+ {
+  "name": "Mystic Bolt-Action Rifle",
+  "kind": "weapon",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Marksman Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Stock",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Refined Action",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "Range": 100,
+   "RangedDamage": 507,
+   "Strength": 20,
+   "Weight": 4,
+   "WeakPointDamage": 3,
+   "MagicPower": 80
+  }
+ },
+ {
+  "name": "Mystic Dagger",
+  "kind": "weapon",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Gilded Blade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Guard",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Hilt",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1000,
+   "MeleeDamage": 25,
+   "StaminaCost": 5,
+   "Strength": 0.5,
+   "WeakPointDamage": 1.5,
+   "Weight": 2,
+   "MagicPower": 2,
+   "Stealth": 4,
+   "StaminaEfficiency": 1
+  }
+ },
+ {
+  "name": "Mystic Explosive Grenade Satchel",
+  "kind": "weapon",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Precious Metal Ingot",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Gunpowder",
+    "qty": 6
+   },
+   {
+    "category_or_item": "Wick",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Etched Alloy Ingot",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 30,
+   "Weight": 0.1,
+   "RangedDamage": 570,
+   "Strength": 40
+  }
+ },
+ {
+  "name": "Mystic Lancaster",
+  "kind": "weapon",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Marksman Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Stock",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Refined Action",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1000,
+   "Range": 30,
+   "RangedDamage": 548,
+   "Strength": 15,
+   "Weight": 2,
+   "WeakPointDamage": 2.5,
+   "MagicPower": 80
+  }
+ },
+ {
+  "name": "Mystic Launcher",
+  "kind": "weapon",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Line",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Marksman Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1200,
+   "Range": 40,
+   "RangedDamage": 498,
+   "Strength": 25,
+   "Weight": 2.5,
+   "WeakPointDamage": 1.1,
+   "MagicPower": 80
+  }
+ },
+ {
+  "name": "Mystic Lever-Action Rifle",
+  "kind": "weapon",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Marksman Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Stock",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Refined Action",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1200,
+   "Range": 100,
+   "RangedDamage": 383,
+   "Strength": 15,
+   "Weight": 3,
+   "WeakPointDamage": 2.5,
+   "MagicPower": 80
+  }
+ },
+ {
+  "name": "Mystic Longbow",
+  "kind": "weapon",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Gilded Lumber",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Line",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Etched Ingot",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "Range": 40,
+   "RangedDamage": 953,
+   "Strength": 20,
+   "Weight": 2.5,
+   "WeakPointDamage": 4,
+   "MagicPower": 80
+  }
+ },
+ {
+  "name": "Mystic Maul",
+  "kind": "weapon",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Reinforced Hammer Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Filigree",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1000,
+   "MeleeDamage": 761,
+   "StaminaCost": 3,
+   "Strength": 20,
+   "Weight": 5,
+   "MagicPower": 80
+  }
+ },
+ {
+  "name": "Mystic Revolver",
+  "kind": "weapon",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Marksman Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Refined Action",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1200,
+   "Range": 30,
+   "RangedDamage": 594,
+   "Strength": 15,
+   "Weight": 2,
+   "WeakPointDamage": 2,
+   "MagicPower": 80
+  }
+ },
+ {
+  "name": "Mystic Short Bow",
+  "kind": "weapon",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Gilded Lumber",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Line",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Etched Ingot",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "Range": 40,
+   "RangedDamage": 575,
+   "Strength": 20,
+   "Weight": 2.5,
+   "WeakPointDamage": 3,
+   "MagicPower": 80
+  }
+ },
+ {
+  "name": "Mystic Shotgun",
+  "kind": "weapon",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Marksman Barrel",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Refined Action",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "Range": 40,
+   "RangedDamage": 1215,
+   "Strength": 20,
+   "Weight": 5,
+   "WeakPointDamage": 1.1,
+   "MagicPower": 80,
+   "MeleeDamage": 300
+  }
+ },
+ {
+  "name": "Mystic Slingbow",
+  "kind": "weapon",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Filigree",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Rope",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "Range": 50,
+   "RangedDamage": 761,
+   "Strength": 15,
+   "Weight": 4,
+   "MagicPower": 80,
+   "WeakPointDamage": 1.75
+  }
+ },
+ {
+  "name": "Mystic Sword",
+  "kind": "weapon",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Gilded Blade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Guard",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Hilt",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cut Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1200,
+   "MeleeDamage": 291,
+   "StaminaCost": 3,
+   "Strength": 10,
+   "Weight": 1,
+   "MagicPower": 80,
+   "WeakPointDamage": 3
+  }
+ },
+ {
+  "name": "Mystic Throwing Knife Sheath",
+  "kind": "weapon",
+  "tier": 6,
+  "slots": [
+   {
+    "category_or_item": "Gilded Blade",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Durable Cloth",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 80,
+   "Weight": 0.1,
+   "RangedDamage": 304,
+   "WeakPointDamage": 3.5,
+   "Strength": 4,
+   "StaminaCost": 2
+  }
+ },
+ {
+  "name": "Ornate Blunderbuss",
+  "kind": "weapon",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Marksman Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Refined Action",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 500,
+   "Range": 20,
+   "RangedDamage": 1013,
+   "Strength": 30,
+   "Weight": 5,
+   "WeakPointDamage": 1.1,
+   "MagicPower": 35
+  }
+ },
+ {
+  "name": "Ornate Bolt-Action Rifle",
+  "kind": "weapon",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Metal Plate",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Stock",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Refined Action",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 500,
+   "Range": 100,
+   "RangedDamage": 225,
+   "Strength": 20,
+   "Weight": 4,
+   "WeakPointDamage": 3,
+   "MagicPower": 35
+  }
+ },
+ {
+  "name": "Ornate Dagger",
+  "kind": "weapon",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Blade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Guard",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Hilt",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 600,
+   "MeleeDamage": 25,
+   "StaminaCost": 5,
+   "Strength": 0.5,
+   "WeakPointDamage": 1.5,
+   "Weight": 1,
+   "MagicPower": 1.5,
+   "Stealth": 3,
+   "StaminaEfficiency": 1
+  }
+ },
+ {
+  "name": "Ornate Explosive Grenade Satchel",
+  "kind": "weapon",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Gunpowder",
+    "qty": 4
+   },
+   {
+    "category_or_item": "Wick",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Precious Metal Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 30,
+   "Weight": 0.1,
+   "RangedDamage": 253,
+   "Strength": 40
+  }
+ },
+ {
+  "name": "Ornate Launcher",
+  "kind": "weapon",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Line",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Marksman Barrel",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "Range": 40,
+   "RangedDamage": 221,
+   "Strength": 20,
+   "Weight": 2.5,
+   "WeakPointDamage": 1.1,
+   "MagicPower": 35
+  }
+ },
+ {
+  "name": "Ornate Longbow",
+  "kind": "weapon",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Carved Wood",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Line",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Etched Ingot",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 500,
+   "Range": 40,
+   "RangedDamage": 423,
+   "Strength": 20,
+   "Weight": 2.5,
+   "WeakPointDamage": 3,
+   "MagicPower": 35
+  }
+ },
+ {
+  "name": "Ornate Maul",
+  "kind": "weapon",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Hammer Head",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Pole",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Hilt",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 600,
+   "MeleeDamage": 338,
+   "StaminaCost": 3,
+   "Strength": 20,
+   "Weight": 4,
+   "MagicPower": 35
+  }
+ },
+ {
+  "name": "Ornate Revolver",
+  "kind": "weapon",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Marksman Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Fasteners",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Filigree",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Action",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "Range": 30,
+   "RangedDamage": 264,
+   "Strength": 15,
+   "Weight": 2,
+   "WeakPointDamage": 2,
+   "MagicPower": 35
+  }
+ },
+ {
+  "name": "Ornate Sword",
+  "kind": "weapon",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Blade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Guard",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wrap",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 800,
+   "MeleeDamage": 129,
+   "StaminaCost": 3,
+   "Strength": 10,
+   "Weight": 1,
+   "MagicPower": 35,
+   "WeakPointDamage": 2.6
+  }
+ },
+ {
+  "name": "Ornate Throwing Knife Sheath",
+  "kind": "weapon",
+  "tier": 4,
+  "slots": [
+   {
+    "category_or_item": "Blade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cloth",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 50,
+   "Weight": 0.1,
+   "RangedDamage": 135,
+   "WeakPointDamage": 3,
+   "Strength": 3,
+   "StaminaCost": 2
+  }
+ },
+ {
+  "name": "Porter Pistol",
+  "kind": "weapon",
+  "tier": 7,
+  "slots": [
+   {
+    "category_or_item": "Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Filigree",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Refined Action",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 1200,
+   "Range": 30,
+   "RangedDamage": 486,
+   "Strength": 15,
+   "Weight": 2,
+   "WeakPointDamage": 1.5,
+   "MagicPower": 80
+  }
+ },
+ {
+  "name": "Refined Bolt-Action Rifle",
+  "kind": "weapon",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Leather",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Stock",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Action",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 300,
+   "Range": 100,
+   "RangedDamage": 200,
+   "Strength": 20,
+   "Weight": 4,
+   "WeakPointDamage": 3,
+   "MagicPower": 15
+  }
+ },
+ {
+  "name": "Refined Explosive Grenade Satchel",
+  "kind": "weapon",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Crude Gunpowder",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wick",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 20,
+   "Weight": 0.1,
+   "RangedDamage": 113,
+   "Strength": 40
+  }
+ },
+ {
+  "name": "Refined Launcher",
+  "kind": "weapon",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Stock",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Line",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Barrel",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 450,
+   "Range": 40,
+   "RangedDamage": 98,
+   "Strength": 15,
+   "Weight": 2.5,
+   "WeakPointDamage": 1.1,
+   "MagicPower": 15
+  }
+ },
+ {
+  "name": "Refined Longbow",
+  "kind": "weapon",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Animal Fibre",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 200,
+   "Range": 40,
+   "RangedDamage": 188,
+   "Strength": 20,
+   "Weight": 2.5,
+   "WeakPointDamage": 2.5,
+   "MagicPower": 15
+  }
+ },
+ {
+  "name": "Refined Maul",
+  "kind": "weapon",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 400,
+   "MeleeDamage": 150,
+   "StaminaCost": 3,
+   "Strength": 20,
+   "Weight": 3,
+   "MagicPower": 15
+  }
+ },
+ {
+  "name": "Refined Revolver",
+  "kind": "weapon",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Fasteners",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Stock",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Action",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 450,
+   "Range": 30,
+   "RangedDamage": 117,
+   "Strength": 15,
+   "Weight": 2,
+   "WeakPointDamage": 1.5,
+   "MagicPower": 15
+  }
+ },
+ {
+  "name": "Refined Sword",
+  "kind": "weapon",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Blade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Guard",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 450,
+   "MeleeDamage": 57,
+   "StaminaCost": 3,
+   "Strength": 10,
+   "Weight": 1,
+   "MagicPower": 15,
+   "WeakPointDamage": 2.2
+  }
+ },
+ {
+  "name": "Refined Throwing Knife Sheath",
+  "kind": "weapon",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Thread",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "Durability": 35,
+   "Weight": 0.1,
+   "RangedDamage": 60,
+   "WeakPointDamage": 2.5,
+   "Strength": 2,
+   "StaminaCost": 2
+  }
+ },
+ {
+  "name": "Rugged Dagger",
+  "kind": "weapon",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Blade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Guard",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wrap",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 500,
+   "MeleeDamage": 35,
+   "StaminaCost": 5,
+   "Strength": 0.75,
+   "WeakPointDamage": 1.75,
+   "Weight": 1,
+   "MagicPower": 1,
+   "Stealth": 4,
+   "StaminaEfficiency": 1
+  }
+ },
+ {
+  "name": "Rugged Explosive Grenade Satchel",
+  "kind": "weapon",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Gunpowder",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wick",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 25,
+   "Weight": 0.1,
+   "RangedDamage": 169,
+   "Strength": 40
+  }
+ },
+ {
+  "name": "Rugged Lancaster",
+  "kind": "weapon",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wrap",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Stock",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Action",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 500,
+   "Range": 30,
+   "RangedDamage": 162,
+   "Strength": 15,
+   "Weight": 2,
+   "WeakPointDamage": 1.75,
+   "MagicPower": 23
+  }
+ },
+ {
+  "name": "Rugged Lever-Action Rifle",
+  "kind": "weapon",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Metal Plate",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Handle",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Action",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 600,
+   "Range": 100,
+   "RangedDamage": 113,
+   "Strength": 15,
+   "Weight": 3,
+   "WeakPointDamage": 2,
+   "MagicPower": 23
+  }
+ },
+ {
+  "name": "Rugged Maul",
+  "kind": "weapon",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Pole",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wrap",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 500,
+   "MeleeDamage": 225,
+   "StaminaCost": 3,
+   "Strength": 20,
+   "Weight": 4,
+   "MagicPower": 23
+  }
+ },
+ {
+  "name": "Rugged Short Bow",
+  "kind": "weapon",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Milled Lumber",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Line",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 500,
+   "Range": 40,
+   "RangedDamage": 170,
+   "Strength": 20,
+   "Weight": 2.5,
+   "WeakPointDamage": 2,
+   "MagicPower": 23
+  }
+ },
+ {
+  "name": "Rugged Shotgun",
+  "kind": "weapon",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Barrel",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Fasteners",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Stock",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Action",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 300,
+   "Range": 40,
+   "RangedDamage": 540,
+   "Strength": 20,
+   "Weight": 5,
+   "WeakPointDamage": 1.1,
+   "MagicPower": 23,
+   "MeleeDamage": 100
+  }
+ },
+ {
+  "name": "Rugged Slingbow",
+  "kind": "weapon",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Stock",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Metal Plate",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Rope",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Leather",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 400,
+   "Range": 50,
+   "RangedDamage": 225,
+   "Strength": 15,
+   "Weight": 4,
+   "MagicPower": 23,
+   "WeakPointDamage": 1.75
+  }
+ },
+ {
+  "name": "Rugged Sword",
+  "kind": "weapon",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Blade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Wrap",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Hilt",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 600,
+   "MeleeDamage": 89,
+   "StaminaCost": 3,
+   "Strength": 10,
+   "Weight": 1,
+   "MagicPower": 23,
+   "WeakPointDamage": 2.4
+  }
+ },
+ {
+  "name": "Rugged Throwing Knife Sheath",
+  "kind": "weapon",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Etched Ingot",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Cloth",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 50,
+   "Weight": 0.1,
+   "RangedDamage": 90,
+   "WeakPointDamage": 3,
+   "Strength": 3,
+   "StaminaCost": 2
+  }
+ },
+ {
+  "name": "Simple Explosive Grenade Satchel",
+  "kind": "weapon",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Glass",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Crude Gunpowder",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Twine",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 15,
+   "Weight": 0.1,
+   "RangedDamage": 75,
+   "Strength": 40
+  }
+ },
+ {
+  "name": "Simple Maul",
+  "kind": "weapon",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Stone Block",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Log",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Straps",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 250,
+   "MeleeDamage": 100,
+   "StaminaCost": 3,
+   "Strength": 20,
+   "Weight": 4,
+   "MagicPower": 10
+  }
+ },
+ {
+  "name": "Simple Short Bow",
+  "kind": "weapon",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Log",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Animal Fibre",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 250,
+   "Range": 40,
+   "RangedDamage": 75,
+   "Strength": 15,
+   "Weight": 2,
+   "WeakPointDamage": 2
+  }
+ },
+ {
+  "name": "Simple Slingbow",
+  "kind": "weapon",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Log",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Straps",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 200,
+   "Range": 40,
+   "RangedDamage": 100,
+   "Strength": 15,
+   "Weight": 2.5,
+   "WeakPointDamage": 1.5
+  }
+ },
+ {
+  "name": "Simple Sword",
+  "kind": "weapon",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Ingot",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Log",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 300,
+   "MeleeDamage": 38,
+   "StaminaCost": 3,
+   "Strength": 10,
+   "Weight": 1,
+   "MagicPower": 10,
+   "WeakPointDamage": 2
+  }
+ },
+ {
+  "name": "Simple Throwing Knife Sheath",
+  "kind": "weapon",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Stone Block",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Log",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Straps",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Durability": 20,
+   "Weight": 0.1,
+   "RangedDamage": 40,
+   "WeakPointDamage": 2,
+   "Strength": 1,
+   "StaminaCost": 2
+  }
+ },
+ {
+  "name": "Artisanal Loaf",
+  "kind": "food",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Aromatic",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Dough",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.4,
+   "StaminaMax": 30,
+   "StaminaRegenRate": 5,
+   "Fed": 45,
+   "EffectDuration": 1620
+  }
+ },
+ {
+  "name": "Beef Wellington",
+  "kind": "food",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Raw Meat",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Dough",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Mushroom",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5,
+   "HealthMax": 350,
+   "Fed": 100,
+   "EffectDuration": 3600
+  }
+ },
+ {
+  "name": "Black Pudding",
+  "kind": "food",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Bread",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Bound Ichor",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.3,
+   "HealthMax": 50,
+   "Fed": 30,
+   "EffectDuration": 1080,
+   "StaminaMax": 15,
+   "HealthRegenRate": 50,
+   "StaminaRegenRate": 2
+  }
+ },
+ {
+  "name": "Bread",
+  "kind": "food",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Dough",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.3,
+   "StaminaMax": 15,
+   "StaminaRegenRate": 2,
+   "Fed": 35,
+   "EffectDuration": 1260
+  }
+ },
+ {
+  "name": "Captain's Plate",
+  "kind": "food",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Raw Fish",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Raw Edible Plants",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Broth",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.4,
+   "HealthMax": 150,
+   "StaminaMax": 45,
+   "HealthRegenRate": 300,
+   "Fed": 45,
+   "EffectDuration": 1620
+  }
+ },
+ {
+  "name": "Catch of the Day",
+  "kind": "food",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Raw Fish",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Marinade",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.4,
+   "HealthMax": 175,
+   "HealthRegenRate": 300,
+   "Fed": 45,
+   "EffectDuration": 1620
+  }
+ },
+ {
+  "name": "Coffee",
+  "kind": "food",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Coffee",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.3,
+   "StaminaRegenRate": 4,
+   "Fed": 10,
+   "EffectDuration": 360
+  }
+ },
+ {
+  "name": "Coffee and Crumpets",
+  "kind": "food",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Coffee",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Dough",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.3,
+   "StaminaRegenRate": 8,
+   "Fed": 30,
+   "EffectDuration": 1080
+  }
+ },
+ {
+  "name": "Cured Meat",
+  "kind": "food",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Raw Meat",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Halite",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "HealthMax": 45,
+   "HealthRegenRate": 15,
+   "Weight": 0.1,
+   "EffectDuration": 1080,
+   "Fed": 30
+  }
+ },
+ {
+  "name": "Dumpling",
+  "kind": "food",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Dough",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Broth",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "EffectDuration": 720,
+   "Weight": 0.1,
+   "StaminaRegenRate": 9,
+   "Fed": 20
+  }
+ },
+ {
+  "name": "Fish Cutlet",
+  "kind": "food",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Raw Fish",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Spice",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.3,
+   "HealthMax": 70,
+   "HealthRegenRate": 200,
+   "Fed": 35,
+   "EffectDuration": 1260
+  }
+ },
+ {
+  "name": "Fish Fingers",
+  "kind": "food",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Raw Fish",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Dough",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Spice",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.3,
+   "HealthMax": 30,
+   "HealthRegenRate": 200,
+   "StaminaRegenRate": 3,
+   "Fed": 35,
+   "EffectDuration": 1260
+  }
+ },
+ {
+  "name": "Gazpacho",
+  "kind": "food",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Salad",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Broth",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.3,
+   "StaminaMax": 75,
+   "Fed": 50,
+   "EffectDuration": 1800
+  }
+ },
+ {
+  "name": "Grilled Fish",
+  "kind": "food",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Raw Fish",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.2,
+   "HealthMax": 15,
+   "HealthRegenRate": 100,
+   "Fed": 25,
+   "EffectDuration": 900
+  }
+ },
+ {
+  "name": "Hearty Stew",
+  "kind": "food",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Raw Meat",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Raw Edible Plants",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Broth",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Aromatic",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "EffectDuration": 1800,
+   "Weight": 0.4,
+   "HealthMax": 266,
+   "StaminaMax": 45,
+   "Fed": 50
+  }
+ },
+ {
+  "name": "Lunar Nectar",
+  "kind": "food",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Raw Fruit",
+    "qty": 3
+   },
+   {
+    "category_or_item": "Glass",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "EffectDuration": 1080,
+   "Weight": 0.3,
+   "HealthMax": 75,
+   "HealthRegenRate": 40,
+   "MagicPower": 0.05,
+   "Fed": 30,
+   "WeakPointDamage": 0.1
+  }
+ },
+ {
+  "name": "Mixed Plants",
+  "kind": "food",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Raw Edible Plants",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Raw Edible Plants",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.2,
+   "StaminaMax": 20,
+   "Fed": 20,
+   "EffectDuration": 720
+  }
+ },
+ {
+  "name": "Nectar",
+  "kind": "food",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Raw Fruit",
+    "qty": 5
+   },
+   {
+    "category_or_item": "Glass",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Aromatic",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "EffectDuration": 1440,
+   "Weight": 0.4,
+   "HealthMax": 200,
+   "HealthRegenRate": 80,
+   "Fed": 40,
+   "WeakPointDamage": 0.3,
+   "MagicPower": 0.15
+  }
+ },
+ {
+  "name": "Oatmeal",
+  "kind": "food",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Oats",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Raw Fruit",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Spice",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "EffectDuration": 1260,
+   "Weight": 0.3,
+   "StaminaMax": 30,
+   "StaminaRegenRate": 4,
+   "Fed": 35
+  }
+ },
+ {
+  "name": "Perfect Steak",
+  "kind": "food",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Marinade",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Raw Meat",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.4,
+   "HealthMax": 266,
+   "HealthRegenRate": 90,
+   "Fed": 40,
+   "EffectDuration": 1440
+  }
+ },
+ {
+  "name": "Pie",
+  "kind": "food",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Meator Fruit",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Meator Fruit",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Dough",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Aromatic",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "EffectDuration": 3600,
+   "Weight": 0.5,
+   "HealthMax": 250,
+   "HealthRegenRate": 100,
+   "Fed": 100
+  }
+ },
+ {
+  "name": "Pot Pie",
+  "kind": "food",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Raw Meat",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Dough",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Spice",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.3,
+   "HealthMax": 100,
+   "HealthRegenRate": 30,
+   "StaminaRegenRate": 2,
+   "Fed": 35,
+   "EffectDuration": 1260
+  }
+ },
+ {
+  "name": "Ritual Fabled Meat",
+  "kind": "food",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Fabled Meat",
+    "qty": 5
+   },
+   {
+    "category_or_item": "Gem",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Gem",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "EffectDuration": 1440,
+   "Weight": 5,
+   "HealthMax": 275,
+   "StaminaMax": 50,
+   "MagicPower": 0.06,
+   "Fed": 40
+  }
+ },
+ {
+  "name": "Ritual Meat",
+  "kind": "food",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Raw Meat",
+    "qty": 5
+   },
+   {
+    "category_or_item": "Gem",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Gem",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Gem",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "EffectDuration": 1440,
+   "Weight": 5,
+   "HealthMax": 266,
+   "StaminaMax": 45,
+   "MagicPower": 0.04,
+   "Fed": 40
+  }
+ },
+ {
+  "name": "Roasted Berries",
+  "kind": "food",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Raw Berries",
+    "qty": 2
+   }
+  ],
+  "base_stats": {
+   "HealthMax": 5,
+   "Weight": 0.2,
+   "EffectDuration": 360,
+   "Fed": 10,
+   "HealthRegenRate": 5,
+   "StaminaMax": 5
+  }
+ },
+ {
+  "name": "Roasted Meat",
+  "kind": "food",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Raw Meat",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.2,
+   "HealthMax": 25,
+   "HealthRegenRate": 8,
+   "Fed": 15,
+   "EffectDuration": 720
+  }
+ },
+ {
+  "name": "Roasted Seeds",
+  "kind": "food",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Seed",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Spice",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "EffectDuration": 1080,
+   "Weight": 0.3,
+   "StaminaMax": 10,
+   "StaminaRegenRate": 1,
+   "Fed": 25,
+   "HealthMax": 20
+  }
+ },
+ {
+  "name": "Salad",
+  "kind": "food",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Raw Edible Plants",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Raw Edible Plants",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Spice",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.3,
+   "StaminaMax": 30,
+   "Fed": 30,
+   "EffectDuration": 1080
+  }
+ },
+ {
+  "name": "Sashimi",
+  "kind": "food",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Raw Fish",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Oil",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.2,
+   "HealthRegenRate": 500,
+   "Fed": 20,
+   "EffectDuration": 720,
+   "HealthMax": 50
+  }
+ },
+ {
+  "name": "Spiced Latte",
+  "kind": "food",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Spice",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Oats",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Coffee",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "EffectDuration": 1260,
+   "Weight": 0.3,
+   "StaminaMax": 10,
+   "StaminaRegenRate": 8,
+   "Fed": 30,
+   "Speed": 0.014
+  }
+ },
+ {
+  "name": "Spiced Tubers",
+  "kind": "food",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Potato",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Spice",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "EffectDuration": 1800,
+   "Weight": 0.3,
+   "StaminaMax": 30,
+   "Fed": 50
+  }
+ },
+ {
+  "name": "Spring Rolls",
+  "kind": "food",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Raw Edible Plants",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Raw Edible Plants",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Refined Flour",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.2,
+   "StaminaMax": 15,
+   "StaminaRegenRate": 1,
+   "Fed": 25,
+   "EffectDuration": 900
+  }
+ },
+ {
+  "name": "Stew",
+  "kind": "food",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Raw Meat",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Raw Edible Plants",
+    "qty": 2
+   },
+   {
+    "category_or_item": "Broth",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.3,
+   "HealthMax": 100,
+   "StaminaMax": 30,
+   "Fed": 35,
+   "EffectDuration": 1260,
+   "ColdResistance": 0.2,
+   "StaminaRegenRate": 0.5
+  }
+ },
+ {
+  "name": "Surf and Turf",
+  "kind": "food",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Raw Meat",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Raw Fish",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Oil",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Marinade",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.5,
+   "HealthMax": 266,
+   "HealthRegenRate": 300,
+   "Fed": 45,
+   "EffectDuration": 1620
+  }
+ },
+ {
+  "name": "Tack",
+  "kind": "food",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Refined Flour",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.2,
+   "StaminaMax": 10,
+   "StaminaRegenRate": 1,
+   "Fed": 25,
+   "EffectDuration": 900
+  }
+ },
+ {
+  "name": "Tender Steak",
+  "kind": "food",
+  "tier": 2,
+  "slots": [
+   {
+    "category_or_item": "Raw Meat",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Spice",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.3,
+   "HealthMax": 100,
+   "HealthRegenRate": 15,
+   "Fed": 30,
+   "EffectDuration": 1080
+  }
+ },
+ {
+  "name": "Vegetable Medley",
+  "kind": "food",
+  "tier": 3,
+  "slots": [
+   {
+    "category_or_item": "Salad",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Aromatic",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "Weight": 0.4,
+   "StaminaMax": 45,
+   "Fed": 40,
+   "EffectDuration": 1440
+  }
+ },
+ {
+  "name": "Wasna",
+  "kind": "food",
+  "tier": 1,
+  "slots": [
+   {
+    "category_or_item": "Raw Meat",
+    "qty": 1
+   },
+   {
+    "category_or_item": "Raw Berries",
+    "qty": 1
+   }
+  ],
+  "base_stats": {
+   "EffectDuration": 900,
+   "Weight": 0.2,
+   "HealthMax": 25,
+   "StaminaMax": 15,
+   "Fed": 25
+  }
+ }
+]
